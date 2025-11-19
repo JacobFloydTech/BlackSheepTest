@@ -1,15 +1,42 @@
 body { 
     font-family: "Quicksand", sans-serif;
+    padding: 0;
+    margin: 0;
 }
-header { 
+
+ html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+
+
+
+header {
+    height: 600px;
+    width: 100%;
+    background-image: url("assets/main-banner.png");
+    background-size: cover;
+    background-position: center center; 
+    background-repeat: no-repeat;
+    overflow: hidden;
     position: relative;
 }
 
-.headerImage { 
-    width: 100%;
-    object-fit: fill;
-    z-index: 10;
+@media (max-width: 700px) { 
+    header { 
+        height: 100vh;
+        width: 120vw;
+        margin: 0;
+        padding: 0;
+
+        background-position: 70% center;
+        box-sizing: border-box;
+    }
 }
+
+
 
 .headerWave { 
     width: 100%;
@@ -21,25 +48,73 @@ header {
     border: none;
 }
 
+
 .headerContent { 
     color: white;
     position: absolute;
-    top: 30%;
-    left: 20%;
+}
+@media (min-width: 1200px) { 
+    .headerContent { 
+        top: 30%;
+        left: 20%;
+    }
+    .headerContent > h1 { 
+        font-size: 50px;
+        font-weight: 700;
+    }
+    .headerContent > h2 { 
+        font-weight: 500;
+        font-size: 20px;
+    }
+}
+
+@media (min-width: 900px) { 
+    .headerContent { 
+        top: 30%;
+        left: 10%;
+    }
+    .headerContent > h1 { 
+        font-size: 50px;
+        font-weight: 700;
+    }
+    .headerContent > h2 { 
+        font-weight: 500;
+        font-size: 20px;
+    }
+}
+
+
+@media (min-width: 700px) { 
+    .headerContent { 
+        top: 30%;
+        left: 10%;
+    }
+}
+
+
+
+
+
+@media (max-width: 699px) { 
+    .headerContent { 
+        top: 50%;
+        padding: 10px;
+    }
+    .headerContent > h2 { 
+        font-weight: 300;
+    }
 }
 
 .headerContent > h1 { 
-    font-size: 50px;
-    font-weight: 700;
     padding: 0;
     margin: 0;
 }
 
 .headerContent > h2 { 
-    font-weight: 500;
-    font-size: 20px;
+
     padding-top: 10px;
     margin: 0;
+    font-weight: 300;
 }
 
 .headerContent > button { 
@@ -87,6 +162,54 @@ header {
     color: #5E6E66;
     width: 85%;
 }
+
+
+
+@media (min-width: 700px) { 
+    .gridContainer { 
+        width: 50%;
+        margin: auto;
+        display: grid;
+        grid-template-columns: 1fr;
+        justify-items: center;
+        align-items: center;
+    }
+    .gridContent { 
+        display: grid;
+        grid-template-columns: auto auto;
+    }
+
+    .gridContent img { 
+        border-radius: 8px 0px 0px 8px;
+        overflow: hidden;
+    }
+
+    .dogTextContainer { 
+        display: flex;
+        flex-direction: column;
+        padding: 20px;
+        margin-left: 12px;
+    }
+
+
+    .dogTextContainer > h3 { 
+        padding-bottom: 12px;
+        margin: 0;
+        font-size: 23px;
+        font-weight: 300;
+    }
+    .dogTextContainer > p { 
+        padding: 0;
+        margin: 0;
+        font-size: 18px;
+    }
+    
+}
+
+
+
+
+
 @media (min-width: 1200px){ 
     .gridContainer { 
         width: 66%;
@@ -94,12 +217,12 @@ header {
         display: grid;
         justify-items: center;  
         align-items: center;  
+        grid-template-columns: auto auto auto;
         gap: 16px;
     }
-
-    .gridContainer div { 
-        border-radius: 12px;
-        overflow: hidden;
+    .gridContent { 
+        display: flex;
+        flex-direction: column;
     }
 
     .gridContainer img {
@@ -124,26 +247,3 @@ header {
         color: #DE6C17;
     }
 }
-@media (min-width: 700px) { 
-    .gridContainer { 
-        width: 50%;
-        margin: auto;
-        display: grid;
-        justify-items: center;
-        align-items: center;
-    }
-    .gridContent { 
-        display: grid;
-        grid-template-columns: auto auto;
-    }
-
-    .dogTextContainer { 
-        display: flex;
-        flex-direction: column;
-    }
-    
-}
-
-
-
-
