@@ -165,85 +165,86 @@ header {
 
 
 
-@media (min-width: 700px) { 
-    .gridContainer { 
-        width: 50%;
-        margin: auto;
-        display: grid;
-        grid-template-columns: 1fr;
-        justify-items: center;
-        align-items: center;
-    }
-    .gridContent { 
-        display: grid;
-        grid-template-columns: auto auto;
-    }
 
-    .gridContent img { 
-        border-radius: 8px 0px 0px 8px;
-        overflow: hidden;
-    }
-
-    .dogTextContainer { 
-        display: flex;
-        flex-direction: column;
-        padding: 20px;
-        margin-left: 12px;
-    }
-
-
-    .dogTextContainer > h3 { 
-        padding-bottom: 12px;
-        margin: 0;
-        font-size: 23px;
-        font-weight: 300;
-    }
-    .dogTextContainer > p { 
-        padding: 0;
-        margin: 0;
-        font-size: 18px;
-    }
-    
+.gridContainer {
+    display: grid;
+    grid-template-columns: 1fr; 
+    gap: 24px;                 
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
 }
 
 
+.gridContent {
+    display: grid;
+    grid-template-columns: 1fr;
+    border-radius: 8px;
+    overflow: hidden;
+}
 
 
+.gridContent img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
 
-@media (min-width: 1200px){ 
-    .gridContainer { 
-        width: 66%;
-        margin: auto;
-        display: grid;
-        justify-items: center;  
-        align-items: center;  
-        grid-template-columns: auto auto auto;
-        gap: 16px;
+
+.dogTextContainer {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.dogTextContainer > h3 {
+    margin: 0 0 12px 0;
+    font-size: 23px;
+    font-weight: 300;
+}
+
+.dogTextContainer > p {
+    margin: 0;
+    font-size: 18px;
+}
+
+
+.gridContent a {
+    margin-top: 12px;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #DE6C17;
+}
+
+.gridContent a p {
+    font-weight: 700;
+    margin: 0;
+    font-size: 18px;
+}
+
+
+@media (min-width: 700px) {
+    .gridContent {
+        grid-template-columns: 1fr 1fr;
     }
-    .gridContent { 
-        display: flex;
-        flex-direction: column;
+
+    .gridContent img {
+        border-radius: 8px 0 0 8px;
+    }
+}
+
+
+@media (min-width: 1200px) {
+    .gridContainer {
+        grid-template-columns: repeat(3, 1fr);
     }
 
-    .gridContainer img {
-        max-width: 100%;
-        height: auto;
-        display: block;
+    .gridContent {
+        grid-template-columns: 1fr; 
     }
 
-    .gridContainer a { 
-        color: #DE6C17;
-        display: flex;
-        align-items: center;
-    }
-
-    .gridContainer  p { 
-        color: #5E6E66;
-    }
-
-    .gridContainer a p { 
-        font-weight: 700;
-        font-size: 18px;
-        color: #DE6C17;
+    .gridContent img {
+        border-radius: 8px 8px 0 0;
     }
 }
